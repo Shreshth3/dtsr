@@ -22,5 +22,9 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/betafcc/dtsr.git"
+  },
+  "homepage": "https://github.com/betafcc/dtsr#readme",
+  "bugs": {
+    "url": "https://github.com/betafcc/dtsr/issues"
   }
 }
